@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/amoled_black"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:descendantFocusability="blocksDescendants">
+
+    <ImageView
+        android:id="@+id/wallpaperImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:id="@+id/wallpaperScrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"
+        android:background="#FF000000" />
+
+    <View
+        android:id="@+id/ambientGlowView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingTop="6dp">
+
+        <com.litelauncher.ui.TopBarView
+            android:id="@+id/topBarView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/top_bar_height" />
+
+        <TextView
+            android:id="@+id/txtMoveBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#660F172A"
+            android:gravity="center"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="@string/move_hint"
+            android:textColor="@color/accent_teal"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <com.litelauncher.ui.HomeRowsView
+            android:id="@+id/homeRowsView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipChildren="false"
+            android:clipToPadding="false" />
+
+        <com.litelauncher.ui.ButtonHintBar
+            android:id="@+id/homeHintBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="6dp" />
+    </LinearLayout>
+</FrameLayout>

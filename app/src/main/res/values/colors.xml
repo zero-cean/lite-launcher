@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_black">#FF050507</color>
+    <color name="glass_surface">#CC14171F</color>
+    <color name="glass_band_fill">#24FFFFFF</color>
+    <color name="glass_band_stroke">#28FFFFFF</color>
+    <color name="glass_button_fill">#22FFFFFF</color>
+    <color name="glass_button_stroke">#30FFFFFF</color>
+    <color name="glass_button_focused_fill">#44FFFFFF</color>
+    <color name="glass_button_focused_stroke">#CCFFFFFF</color>
+    <color name="tile_focus_stroke">#E6FFFFFF</color>
+    <color name="tile_move_stroke">#FF2DD4BF</color>
+    <color name="empty_plus_fill">#18FFFFFF</color>
+    <color name="empty_plus_stroke">#38FFFFFF</color>
+    <color name="text_primary">#FFF8FAFC</color>
+    <color name="text_secondary">#B3CBD5E1</color>
+    <color name="text_muted">#8094A3B8</color>
+    <color name="accent_teal">#FF2DD4BF</color>
+    <color name="danger_red">#FFF87171</color>
+    <color name="divider_hairline">#33FFFFFF</color>
+    <color name="dialog_scrim">#B3000000</color>
+    <color name="dialog_bg">#E612151C</color>
+</resources>

@@ -1,0 +1,37 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local environment & IDE
+local.properties
+keystore/
+*.jks
+*.keystore
+*.p12
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.env*
+
+# Private planning, specs & session continuity docs
+HANDOFF.md
+SPEC_KIT_QUICKSTART.md
+docs/
+plans/
+specs/
+.specify/
+.agents/

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lite Launcher</string>
+    <string name="notification_service_label">Lite Launcher Notifications</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="quick_settings_title">Quick Settings</string>
+    <string name="notifications_empty">No active notifications</string>
+    <string name="notifications_permission_title">Enable Notification Access</string>
+    <string name="notifications_permission_body">Grant Notification Access to view and dismiss notifications directly on this screen without interrupting your top screen. Runs 100% offline.</string>
+    <string name="grant_notification_access">Grant Access</string>
+    <string name="clear_all">Clear All</string>
+    <string name="write_settings_prompt_title">Allow Brightness Control</string>
+    <string name="write_settings_prompt_body">Android requires \"Modify system settings\" permission for Lite Launcher to adjust screen brightness directly on this screen.</string>
+    <string name="favorites_title">FAVORITES</string>
+    <string name="app_drawer_title">App Drawer</string>
+    <string name="settings_title">Launcher Settings</string>
+    <string name="action_launch_top_screen">Launch on Top Screen</string>
+    <string name="action_launch_other_screen">Launch on Other Screen</string>
+    <string name="action_move">Move</string>
+    <string name="action_remove_from_row">Remove from Row</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_add_to_row">Add to Row…</string>
+    <string name="action_add_app">Add App</string>
+    <string name="action_new_row">+ New Row</string>
+    <string name="action_rename_row">Rename Row</string>
+    <string name="action_delete_row">Delete Row</string>
+    <string name="move_hint">Move mode: D-pad / Tap slot · A to place · B to cancel</string>
+    <string name="accessibility_prompt_title">Enable Quick Panel Shortcut</string>
+    <string name="accessibility_prompt_body">Android requires enabling \"Lite Launcher Quick Panels\" in Accessibility Settings so the bottom-screen buttons can pull down Notifications and Quick Settings. Zero screen content is read.</string>
+    <string name="open_accessibility_settings">Open Settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="wallpaper_load_error">Could not load wallpaper; reverted to AMOLED black.</string>
+    <string name="launch_top_unavailable">Secondary display unavailable; launched on current screen.</string>
+</resources>

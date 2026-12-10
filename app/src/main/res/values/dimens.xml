@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_horizontal">18dp</dimen>
+    <dimen name="screen_padding_vertical">10dp</dimen>
+    <dimen name="top_bar_height">42dp</dimen>
+    <dimen name="quick_button_size">34dp</dimen>
+    <dimen name="quick_button_spacing">8dp</dimen>
+    <dimen name="favorites_band_radius">22dp</dimen>
+    <dimen name="tile_corner_radius">18dp</dimen>
+    <dimen name="dialog_corner_radius">20dp</dimen>
+</resources>
